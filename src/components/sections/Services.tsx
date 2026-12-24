@@ -2,7 +2,6 @@ import Image from "next/image";
 import type { Dictionary } from "@/lib/i18n";
 import { Icon } from "../ui/Icon";
 import { MaskLines, Reveal } from "../ui/Reveal";
-import { PillarArt } from "../visuals/PillarArt";
 
 /**
  * Three pillars, built from data foundations up to AI in daily operations.
@@ -42,14 +41,16 @@ export function Services({ t: services }: { t: Dictionary["services"] }) {
             delay={0.08 * i}
             className="group flex flex-col gap-7 rounded-3xl border border-line bg-surface p-6 md:p-7"
           >
-            <div className="relative overflow-hidden rounded-2xl bg-void">
-              <PillarArt
-                variant={p.icon}
-                className="aspect-[16/10] w-full transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+            {/* One of a matched set of isometric illustrations: indigo and
+                amber objects on a pale lavender ground (Round 3). */}
+            <div className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-tint">
+              <Image
+                src={`/img/pillar-${p.icon}.jpg`}
+                alt=""
+                fill
+                sizes="(min-width: 1216px) 340px, (min-width: 1024px) 28vw, (min-width: 640px) 90vw, 100vw"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
               />
-              <span className="absolute start-3 top-3 grid h-11 w-11 place-items-center rounded-xl bg-signal text-white">
-                <Icon name={p.icon} className="h-[22px] w-[22px]" />
-              </span>
             </div>
 
             <div className="border-b border-line pb-6">

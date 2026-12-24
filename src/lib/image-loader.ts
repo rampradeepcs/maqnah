@@ -13,6 +13,7 @@ const LADDERS: [RegExp, number[]][] = [
   [/^\/img\/hero-lens\.webp$/, [800, 1200, 1600]],
   [/^\/img\/work-[a-z-]+\.jpg$/, [600, 1200]],
   [/^\/img\/industry-[a-z-]+\.jpg$/, [480, 960]],
+  [/^\/img\/pillar-[a-z-]+\.jpg$/, [480, 960]],
 ];
 
 export default function imageLoader({ src, width }: { src: string; width: number }) {

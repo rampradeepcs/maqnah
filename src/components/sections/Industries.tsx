@@ -3,8 +3,9 @@ import type { Dictionary } from "@/lib/i18n";
 import { MaskLines, Reveal } from "../ui/Reveal";
 
 /**
- * Six sectors, three by two, each carried by regional, real-world imagery
- * with the name set over a soft scrim at the foot of the card.
+ * Six sectors, three by two. Each card is one of a matched set of isometric
+ * illustrations (indigo ground, amber and lavender objects), with the name
+ * set on the calm lower third of the art.
  */
 export function Industries({ t: industries }: { t: Dictionary["industries"] }) {
   return (
@@ -25,18 +26,18 @@ export function Industries({ t: industries }: { t: Dictionary["industries"] }) {
               as="article"
               key={ind.name}
               delay={0.06 * (i % 3)}
-              className="group relative aspect-[4/5] overflow-hidden rounded-3xl bg-surface2"
+              className="group relative aspect-[4/5] overflow-hidden rounded-3xl bg-[#1f175e]"
             >
               <Image
                 src={ind.image}
                 alt={ind.alt}
                 fill
                 sizes="(min-width: 1216px) 350px, (min-width: 1024px) 31vw, (min-width: 640px) 50vw, 100vw"
-                className="object-cover transition-transform duration-[1.4s] ease-out group-hover:scale-[1.05]"
+                className="object-cover transition-transform duration-[1.4s] ease-out group-hover:scale-[1.04]"
               />
               <div
                 aria-hidden
-                className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,7,26,0)_40%,rgba(7,7,26,0.35)_62%,rgba(7,7,26,0.82)_100%)]"
+                className="absolute inset-0 bg-[linear-gradient(180deg,rgba(31,23,94,0)_55%,rgba(31,23,94,0.55)_78%,rgba(24,18,74,0.85)_100%)]"
               />
               <div className="absolute inset-x-0 bottom-0 p-6 md:p-7">
                 <h3 className="display t-h3 text-white">{ind.name}</h3>

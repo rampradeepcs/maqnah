@@ -15,7 +15,9 @@ type Name =
   | "x"
   | "menu"
   | "close"
-  | "arrow-right";
+  | "arrow-right"
+  | "award"
+  | "evolve";
 
 const PATHS: Record<Name, React.ReactNode> = {
   chart: (
@@ -95,6 +97,20 @@ const PATHS: Record<Name, React.ReactNode> = {
   menu: <path d="M4 8h16M4 16h16" />,
   close: <path d="m6 6 12 12M18 6 6 18" />,
   "arrow-right": <path d="M5 12h14m-5-5 5 5-5 5" />,
+  award: (
+    <>
+      <circle cx="12" cy="9" r="5.8" />
+      <circle cx="12" cy="9" r="2.3" />
+      <path d="m8.6 13.7-1.6 7.3 5-2.6 5 2.6-1.6-7.3" />
+    </>
+  ),
+  evolve: (
+    <>
+      <path d="M20 12a8 8 0 0 1-14.2 5M4 12a8 8 0 0 1 14.2-5" />
+      <path d="M18.6 3.4V7H15M5.4 20.6V17H9" />
+      <path d="M12 8.6c.35 1.9 1.1 2.65 3 3-1.9.35-2.65 1.1-3 3-.35-1.9-1.1-2.65-3-3 1.9-.35 2.65-1.1 3-3Z" />
+    </>
+  ),
 };
 
 export function Icon({

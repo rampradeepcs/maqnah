@@ -5,8 +5,9 @@ import { MaskLines, Reveal } from "../ui/Reveal";
 
 /**
  * The showcase: no detail pages, no client names, no titles. Each card is a
- * screen from the product we built, with the sector and the story in a
- * white panel set into its lower half.
+ * clean white container: an art-directed scene of the product we built on
+ * top (every one staged differently: phone, laptop, exploded layers, map,
+ * watch, monitor), then the sector in a deep purple capsule and the story.
  */
 export function Work({ t: work }: { t: Dictionary["work"] }) {
   return (
@@ -27,10 +28,8 @@ export function Work({ t: work }: { t: Dictionary["work"] }) {
               as="article"
               key={c.chip}
               delay={0.06 * (i % 3)}
-              className="group flex flex-col overflow-hidden rounded-3xl bg-[#e4e4ec]"
+              className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-surface shadow-[0_28px_60px_-48px_rgba(43,39,105,0.5)]"
             >
-              {/* The screen keeps its own 4:3 frame; its lower band is
-                  where the white panel overlaps. */}
               <div className="relative aspect-[4/3] overflow-hidden">
                 <Image
                   src={c.image}
@@ -40,8 +39,8 @@ export function Work({ t: work }: { t: Dictionary["work"] }) {
                   className="object-cover transition-transform duration-[1.4s] ease-out group-hover:scale-[1.05]"
                 />
               </div>
-              <div className="relative mx-3 -mt-[21%] mb-3 flex-1 rounded-2xl bg-white p-5 shadow-[0_24px_50px_-30px_rgba(19,20,27,0.45)] transition-transform duration-700 ease-out group-hover:-translate-y-1 md:p-6">
-                <h3 className="chip">{c.chip}</h3>
+              <div className="flex flex-1 flex-col items-start p-6 md:p-7">
+                <h3 className="chip bg-signal-deep px-3.5 py-1.5 text-white">{c.chip}</h3>
                 <p className="mt-4 text-[15px] leading-[1.65] text-fg/80">{c.body}</p>
               </div>
             </Reveal>

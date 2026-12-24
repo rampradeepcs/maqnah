@@ -160,8 +160,10 @@
     line-height: 1.06;
   }
 
+  /* Sized so the headline, lead and call to action stand about as tall as
+     the lens beside them (Round 3). */
   .t-hero {
-    font-size: clamp(2.6rem, 5.1vw, 4.5rem);
+    font-size: clamp(2.5rem, 3.9vw, 3.5rem);
     line-height: 1.04;
     letter-spacing: -0.03em;
     text-wrap: pretty;

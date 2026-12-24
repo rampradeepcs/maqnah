@@ -40,7 +40,7 @@ export function Hero({ t: hero }: { t: Dictionary["hero"] }) {
         className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-void"
       />
 
-      <div className="container-x relative grid flex-1 items-center gap-6 pb-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-4 lg:pb-16">
+      <div className="container-x relative grid flex-1 items-center gap-6 pb-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-8 lg:pb-16">
         <div className="relative z-10">
           <h1 className="display t-hero text-fg">
             {words.map((word, i) => {
@@ -85,13 +85,13 @@ export function Hero({ t: hero }: { t: Dictionary["hero"] }) {
           </h1>
 
           <p
-            className="lede rise mt-7 max-w-[46ch] text-muted"
+            className="lede rise mt-6 max-w-[46ch] text-muted"
             style={{ animationDelay: "0.6s" }}
           >
             {hero.lead}
           </p>
 
-          <div className="rise mt-9 hidden md:block" style={{ animationDelay: "0.75s" }}>
+          <div className="rise mt-8 hidden md:block" style={{ animationDelay: "0.75s" }}>
             <a href={hero.cta.href} className="btn btn-primary">
               {hero.cta.label}
               <Icon name="arrow-right" className="arrow h-4 w-4" strokeWidth={2} />
