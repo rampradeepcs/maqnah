@@ -40,7 +40,7 @@ Nav → Hero → Agentic expertise → About → What we do → Industries
 | About | Gradient line strokes; white cards with heavy indigo icon tiles on the left; strengths in an indigo panel with amber icon tiles, ending level with the left column (R3) | `sections/About.tsx`, `visuals/GradientLines.tsx` |
 | What we do | 160px racing-car collage strip after the copy, in indigo with amber for contrast; isometric indigo + amber pillar illustrations (`public/img/pillar-*.jpg`, R3) | `sections/Services.tsx` |
 | Industries | One matched set of isometric illustrations (deep indigo ground, amber/peach/lavender objects), 3 × 2 (R3) | `sections/Industries.tsx` |
-| Our work | Clean white cards: the product on a device in its own photoreal setting (phone at an oil field, laptop in an R&D workshop, lifted tablet layers on amber, tablet in a tractor cab, phone + watch on plinths, stage-lit laptop), always visible with no scroll reveal (28 Dec), then the sector in a deep purple capsule and the story, 3 × 2 (R3) | `sections/Work.tsx` |
+| Our work | Clean white cards: the product on a device in its own photoreal setting (phone at an oil field, laptop in an R&D workshop, lifted tablet layers on coral, tablet in a tractor cab, phone + watch on plinths, stage-lit laptop), each product in its own colours and typeface, never Maqnah's indigo + amber, always visible with no scroll reveal (28 Dec), then the sector in a deep purple capsule and the story, 3 × 2 (R3) | `sections/Work.tsx` |
 | Clients | Greyscale logo strip (testimonials off for now) | `sections/Clients.tsx` |
 | Contact | Two columns: frosted invitation over a night sky, white form card | `sections/Contact.tsx` |
 | Footer | Plain solid Maqnah indigo, thin line icons, copyright, policies | `components/Footer.tsx` |
