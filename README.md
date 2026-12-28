@@ -35,12 +35,12 @@ Nav → Hero → Agentic expertise → About → What we do → Industries
 | Section | Note | Where |
 | --- | --- | --- |
 | Nav | Official lock-up top left, simple navigation | `components/Nav.tsx`, `ui/Logo.tsx` |
-| Hero | Keep the cube-wall texture; detailed 3D lens on top; two small colour graphics in the title; opacity overlay; one "See our work" button; headline sized so title, lead and button stand as tall as the lens (R3) | `sections/Hero.tsx`, `visuals/HeadlineGraphic.tsx`, `visuals/WaveGrid.tsx` |
+| Hero | Opens with "Homegrown in Saudi Arabia." and a small Saudi flag (28 Dec); keep the cube-wall texture; detailed 3D lens on top; two small colour graphics in the title; opacity overlay; one "See our work" button; headline sized so title, lead and button stand as tall as the lens (R3) | `sections/Hero.tsx`, `visuals/HeadlineGraphic.tsx`, `visuals/WaveGrid.tsx` |
 | Metrics | Metrics in one horizontal row, large light numerals, in a frosted panel over an indigo gradient with amber and lavender glows, a dot grid and fanned lines (R3) | `sections/Agentic.tsx` |
 | About | Gradient line strokes; white cards with heavy indigo icon tiles on the left; strengths in an indigo panel with amber icon tiles, ending level with the left column (R3) | `sections/About.tsx`, `visuals/GradientLines.tsx` |
 | What we do | 160px racing-car collage strip after the copy, in indigo with amber for contrast; isometric indigo + amber pillar illustrations (`public/img/pillar-*.jpg`, R3) | `sections/Services.tsx` |
 | Industries | One matched set of isometric illustrations (deep indigo ground, amber/peach/lavender objects), 3 × 2 (R3) | `sections/Industries.tsx` |
-| Our work | Clean white cards: an art-directed scene per project, each staged differently (phone, laptop, exploded tablet layers, map, phone + watch, monitor), then the sector in a deep purple capsule and the story, 3 × 2 (R3) | `sections/Work.tsx` |
+| Our work | Clean white cards: the product on a device in its own photoreal setting (phone at an oil field, laptop in an R&D workshop, lifted tablet layers on amber, tablet in a tractor cab, phone + watch on plinths, stage-lit laptop), always visible with no scroll reveal (28 Dec), then the sector in a deep purple capsule and the story, 3 × 2 (R3) | `sections/Work.tsx` |
 | Clients | Greyscale logo strip (testimonials off for now) | `sections/Clients.tsx` |
 | Contact | Two columns: frosted invitation over a night sky, white form card | `sections/Contact.tsx` |
 | Footer | Plain solid Maqnah indigo, thin line icons, copyright, policies | `components/Footer.tsx` |
@@ -146,9 +146,10 @@ The photographs and renders in `public/img/` were generated for this build
 (Pixelcut · Nano Banana Pro and Nano Banana 2.1) to one art direction: light
 grey and white, silver materials and brand-colour accents, no text or logos.
 Their green accents were recoloured to indigo, blue and amber in Round 2. The
-six Our work images are application UI screens, built in HTML and rendered
-for the site; their product names and data are illustrative. All are
-stand-ins until real photography and project visuals are available.
+six Our work images are application UI screens, built in HTML and composited
+onto generated device scenes (Figma AI); their product names and data are
+illustrative. All are stand-ins until real photography and project visuals
+are available. The Saudi flag (`flag-sa.svg`) is the flag-icons artwork.
 
 Client logos live in `public/brand/clients/`: Qiddiya's official artwork,
 plus the simple marks described above.

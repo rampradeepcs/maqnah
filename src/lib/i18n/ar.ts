@@ -98,6 +98,7 @@ export const ar = {
     }
   },
   "hero": {
+    "origin": "نشأنا في السعودية.",
     "headline": "نهندس الذكاء الذي يحرك المرحلة المقبلة للمملكة.",
     "headlineIcons": {
       0: "data",

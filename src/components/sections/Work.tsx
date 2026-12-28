@@ -5,9 +5,12 @@ import { MaskLines, Reveal } from "../ui/Reveal";
 
 /**
  * The showcase: no detail pages, no client names, no titles. Each card is a
- * clean white container: an art-directed scene of the product we built on
- * top (every one staged differently: phone, laptop, exploded layers, map,
- * watch, monitor), then the sector in a deep purple capsule and the story.
+ * clean white container: the product on a device in its own photoreal setting
+ * (oil field, R&D workshop, lifted panels, tractor cab, phone + watch,
+ * stage-lit laptop), then the sector in a deep purple capsule and the story.
+ *
+ * The cards deliberately skip the scroll reveal and lazy loading: a card that
+ * waits at opacity 0 looks like a mock that failed to load.
  */
 export function Work({ t: work }: { t: Dictionary["work"] }) {
   return (
@@ -23,11 +26,9 @@ export function Work({ t: work }: { t: Dictionary["work"] }) {
         />
 
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {work.items.map((c, i) => (
-            <Reveal
-              as="article"
+          {work.items.map((c) => (
+            <article
               key={c.chip}
-              delay={0.06 * (i % 3)}
               className="group flex flex-col overflow-hidden rounded-3xl border border-line bg-surface shadow-[0_28px_60px_-48px_rgba(43,39,105,0.5)]"
             >
               <div className="relative aspect-[4/3] overflow-hidden">
@@ -35,6 +36,7 @@ export function Work({ t: work }: { t: Dictionary["work"] }) {
                   src={c.image}
                   alt=""
                   fill
+                  loading="eager"
                   sizes="(min-width: 1216px) 350px, (min-width: 1024px) 31vw, (min-width: 640px) 50vw, 100vw"
                   className="object-cover transition-transform duration-[1.4s] ease-out group-hover:scale-[1.05]"
                 />
@@ -43,7 +45,7 @@ export function Work({ t: work }: { t: Dictionary["work"] }) {
                 <h3 className="chip bg-signal-deep px-3.5 py-1.5 text-white">{c.chip}</h3>
                 <p className="mt-4 text-[15px] leading-[1.65] text-fg/80">{c.body}</p>
               </div>
-            </Reveal>
+            </article>
           ))}
         </div>
 

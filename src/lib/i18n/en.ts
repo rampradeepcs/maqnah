@@ -80,6 +80,7 @@ export const en = {
   },
 
   hero: {
+    origin: "Homegrown in Saudi Arabia.",
     headline: "Engineering the intelligence that powers the Kingdom's next era.",
     headlineIcons: { 0: "data", 2: "ai" },
     lead: "Maqnah builds AI-native data platforms that let enterprises and startups across Saudi Arabia and the GCC sense, decide and act at the speed of change.",

@@ -92,6 +92,8 @@ export type Dictionary = {
   };
 
   hero: {
+    /** Opening line of the headline; the Saudi flag follows it */
+    origin: string;
     headline: string;
     /** Word index (split on spaces) → the small colour graphic that follows it */
     headlineIcons: Record<number, HeadlineGraphic>;

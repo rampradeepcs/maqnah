@@ -43,6 +43,19 @@ export function Hero({ t: hero }: { t: Dictionary["hero"] }) {
       <div className="container-x relative grid flex-1 items-center gap-6 pb-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-8 lg:pb-16">
         <div className="relative z-10">
           <h1 className="display t-hero text-fg">
+            {/* Opening line, on its own row so the flag always sits by the name */}
+            <span className="rise mb-[0.3em] block text-[0.62em] leading-[1.15] text-signal">
+              {hero.origin}{" "}
+              <Image
+                src="/img/flag-sa.svg"
+                alt=""
+                width={32}
+                height={24}
+                unoptimized
+                loading="eager"
+                className="ms-[0.15em] inline-block h-[0.72em] w-auto translate-y-[-0.06em] rounded-[0.14em] align-middle shadow-[0_0_0_1px_rgba(19,20,27,0.08),0_6px_14px_-8px_rgba(19,20,27,0.5)]"
+              />{" "}
+            </span>
             {words.map((word, i) => {
               const icon = hero.headlineIcons[i];
               const delay = `${0.12 + i * 0.06}s`;
